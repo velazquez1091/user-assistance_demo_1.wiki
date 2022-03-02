@@ -11,7 +11,7 @@
 ---|---|---|---
 |column text 1 | column text 2 | column text 3 | column text 4 |
 
-
+![Profile Imag](https://github.com/velazquez1091/user-assistance_demo_1/blob/main/Profile%20Pic%201.JPG)
 
 
 ...|...|...
